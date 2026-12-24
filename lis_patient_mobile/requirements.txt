@@ -1,0 +1,2 @@
+# Flet SDK, hot reload CLI and native preview client, all on the same release.
+flet[cli,desktop]==1.1.4
